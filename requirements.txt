@@ -1,0 +1,8 @@
+dnspython==2.9.2
+Faker==40.83.0
+mongoengine==0.29.3
+pika==1.5.2
+pymongo==4.20.3
+python-dotenv==1.2.4
+redis==8.2.1
+tzdata==2026.6

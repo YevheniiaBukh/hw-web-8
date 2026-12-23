@@ -1,6 +1,6 @@
 import os
 from dotenv import load_dotenv
-from mongoengine import connect, Document, StringField, ListField, ReferenceField
+from mongoengine import connect, Document, StringField, ListField, ReferenceField, BooleanField
 
 load_dotenv()
 
@@ -20,3 +20,8 @@ class Quote(Document):
     tags = ListField(StringField())
     author = ReferenceField(Author, required=True)
     quote = StringField(required=True)
+    
+class Contact(Document):
+    fullname = StringField(required=True)
+    email = StringField(required=True)
+    sent = BooleanField(default=False)
